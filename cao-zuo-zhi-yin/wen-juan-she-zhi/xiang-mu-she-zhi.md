@@ -2,7 +2,7 @@
 
 在“基本设置”的“基础设置”项中可补充完整项目信息，包括所属产品、问卷负责人、问卷关注人、提示语言。
 
-<figure><img src="../../.gitbook/assets/image (17) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1452).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 1. 问卷首次开始回收/提交审核前，需补充完整所属产品和负责人信息
@@ -23,13 +23,11 @@
 3.若多名用户同时编辑/设置同一份问卷，以最后保存的一份问卷内容为准。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
-
 ## 设置关注人
 
 关注人即本问卷的普通用户，支持为关注人分配指定权限，且该问卷出现在他的“我的问卷”列表中，从而实现该问卷的协同编辑及管理。
 
-<figure><img src="../../.gitbook/assets/image (1097).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1453).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="danger" %}
 1. 仅问卷负责人可添加关注人并为其分配权限
@@ -41,7 +39,7 @@
 
 提示语言指的是，在答题端中显示的提示语语种，默认为中文简体，可根据实际需要设置其他语种。
 
-<figure><img src="../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1454).png" alt=""><figcaption></figcaption></figure>
 
 
 

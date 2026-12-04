@@ -64,7 +64,7 @@ iMUR问卷系统提供专业的在线调研及统计工具，服务于国内&海
 
 ### 支持游戏内嵌投放，自由配置跳转回调
 
-<figure><img src=".gitbook/assets/image (1207).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1451).png" alt=""><figcaption></figcaption></figure>
 
 ### 答题数据实时统计，直观图表展示
 
