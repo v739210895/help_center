@@ -1,8 +1,8 @@
 # 答卷甄别
 
-系统提供答卷甄别功能，适用场景：玩家提交后系统自动按指定条件把不符合要求的样本剔除，[在线查看答题数据](../../tong-ji-fen-xi/da-ti-shu-ju-zai-xian-cha-kan.md)/[导出数据](../../xia-zai-shu-ju/)中，不合格样本被标记为无效。
+系统提供答卷甄别功能，适用场景：玩家提交后系统自动按指定条件把不符合要求的样本剔除，[在线查看答题数据](../tong-ji-fen-xi/da-ti-shu-ju-zai-xian-cha-kan.md)/[导出数据](../xia-zai-shu-ju/)中，不合格样本被标记为无效。
 
-<figure><img src="../../../.gitbook/assets/image (13) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (13) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 **特殊说明**
@@ -16,17 +16,19 @@
 
 在“设置”中，进入“甄别设置”入口。
 
-<figure><img src="../../../.gitbook/assets/image (15) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1467).png" alt=""><figcaption></figcaption></figure>
 
 进入页面后，点击“新增条件”或“”添加第一个条件”即可创建一条新的甄别条件。
 
 ### 创建甄别条件
 
-<figure><img src="../../../.gitbook/assets/image (16) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (16) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 设置条件及规则的and、or关系
 
-<figure><img src="../../../.gitbook/assets/Snipaste_2024-01-29_09-26-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1468).png" alt=""><figcaption></figcaption></figure>
+
+
 
 {% hint style="info" %}
 **操作提示**
@@ -34,7 +36,7 @@
 在选择选项时，如需连续n个，在下拉列表中：点选首个选项->按住shift->点选末个选项，松开shift，即可实现连选
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (431).png" alt=""><figcaption><p>设置条件（组）之间的and、or关系</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1469).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **操作提示**
@@ -54,20 +56,20 @@ Q9沙盒类的游戏时间 选中 小于5小时&#x20;
 
 {% endhint %}
 
-![【例】复杂条件 --嵌套条件组](<../../../.gitbook/assets/image (81).png>)
+![【例】复杂条件 --嵌套条件组](<../../.gitbook/assets/image (81).png>)
 
 ## 【STEP 2】保存
 
 设置完所有条件后，点击右上角“保存条件”，完成。
 
-<figure><img src="../../../.gitbook/assets/image (401).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1470).png" alt=""><figcaption></figcaption></figure>
 
 ## 【STEP 3】查看数据
 
 开始回收后，页面会显示被过滤掉的无效答卷总数。
 
-<figure><img src="../../../.gitbook/assets/image (422).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1471).png" alt=""><figcaption></figcaption></figure>
 
-前往[在线查看答题数据](../../tong-ji-fen-xi/da-ti-shu-ju-zai-xian-cha-kan.md) 或 [导出数据](../../xia-zai-shu-ju/)，可查看被过滤的答题记录。
+前往[在线查看答题数据](../tong-ji-fen-xi/da-ti-shu-ju-zai-xian-cha-kan.md) 或 [导出数据](../xia-zai-shu-ju/)，可查看被过滤的答题记录。标签为“自动过滤”。
 
-<figure><img src="../../../.gitbook/assets/image (403).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1472).png" alt=""><figcaption></figcaption></figure>
