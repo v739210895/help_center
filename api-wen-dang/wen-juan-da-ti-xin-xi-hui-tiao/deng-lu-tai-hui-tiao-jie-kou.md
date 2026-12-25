@@ -276,9 +276,9 @@ business\_code必须是int16类型，即 -32768 \~ 32767
 https://in.weisurvey.com/?sid=5f87b81376051f331039dfe5\&openid={openid}**\&callback=2**
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (1109).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1490).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1110).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1491).png" alt=""><figcaption></figcaption></figure>
 
 ## 3. 回调接口调试工具
 
