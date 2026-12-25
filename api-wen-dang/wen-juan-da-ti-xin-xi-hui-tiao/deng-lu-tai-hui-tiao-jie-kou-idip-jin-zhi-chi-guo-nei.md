@@ -16,13 +16,19 @@
 
 接入 idip 回调的问卷必须开启登录(推荐使用 MSDK 登录)，因为 openid 的值在 idip 的参数中是必须的，并且只能在登录之后获取到。
 
+
+
+{% hint style="info" %}
+请接入后，联系“IMUR问卷系统助手”提供问卷以及接口回调命令字，由助手发起接口调用申请
+{% endhint %}
+
 ## 2. 回调说明
 
 ### 2.1 接口自定义参数配置
 
 #### 2.1.1 基础配置
 
-<figure><img src="../../.gitbook/assets/image (1111).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1489).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (1113).png" alt=""><figcaption></figcaption></figure>
 
